@@ -1,0 +1,38 @@
+# Unity 自动生成的缓存文件（绝对不要上传）
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemorySnapshot/
+
+# 系统垃圾文件
+.DS_Store
+Thumbs.db
+.desktop
+
+# Unity 自带的隐藏文件
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+
+# 你现在暂时不上传的美术资源（以后想传再删掉）
+*.png
+*.jpg
+*.jpeg
+*.psd
+*.tga
+*.fbx
+*.obj
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.flac
+*.blend
