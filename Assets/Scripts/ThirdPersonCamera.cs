@@ -8,7 +8,7 @@ public class ThirdPersonCamera : MonoBehaviour
     public float distanceFromTarget = 3f;
 
     [Header("灵敏度")]
-    public float mouseSensitivity = 2f;
+    public float mouseSensitivity = 2f;// 鼠标滚轮
 
     [Header("角度限制")]
     public float topClamp = 70f;   // 向上看的极限角度
